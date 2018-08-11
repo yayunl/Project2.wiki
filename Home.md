@@ -11,8 +11,12 @@ Our chose topic is marriage rates in the United States. We found a dataset that 
 **GitHub link**: https://github.com/krashilili/Projet2
 
 Screenshots for Visualization Inspiration
-![](https://user-images.githubusercontent.com/6620140/43995107-ae119a42-9d6d-11e8-821e-a70d080496d8.png)
+
 Chloropleth map showing marriage rates with a darker gradient showing higher rates. 
+
+![](https://user-images.githubusercontent.com/6620140/43995107-ae119a42-9d6d-11e8-821e-a70d080496d8.png)  
+
+![](https://user-images.githubusercontent.com/6620140/43995131-3788babc-9d6e-11e8-9364-de78994d3c61.png) 
 
 
 
