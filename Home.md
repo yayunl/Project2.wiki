@@ -21,5 +21,6 @@ We could do groups of regions and then two bars for each. One for the earliest y
 Line chart plotting marriage rates.
 ![](https://user-images.githubusercontent.com/6620140/43995131-3788babc-9d6e-11e8-9364-de78994d3c61.png) 
 
-
+Bar chart plotting marriage rates.
+![image](https://user-images.githubusercontent.com/6620140/43995153-a15d9296-9d6e-11e8-8d6f-8dc4fc447efc.png)
 
