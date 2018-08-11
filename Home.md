@@ -11,8 +11,7 @@ Dataset Link https://data.world/siyeh/state-marriage-rate/workspace/file?filenam
 GitHub link: https://github.com/krashilili/Projet2
 
 Screenshots for Visualization Inspiration
-https://user-images.githubusercontent.com/6620140/43995107-ae119a42-9d6d-11e8-821e-a70d080496d8.png
-
+![](https://user-images.githubusercontent.com/6620140/43995107-ae119a42-9d6d-11e8-821e-a70d080496d8.png)
 Chloropleth map showing marriage rates with a darker gradient showing higher rates. 
 
 
