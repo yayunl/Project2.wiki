@@ -4,7 +4,7 @@
 
 **Group Members** - Sofia Muller, Allison van Gemert, Aaron Liu
 
-Our chose topic is marriage rates in the United States. We found a dataset that will lend itself well to different types of static and interactive visualization.
+Our chosen topic is marriage rates in the United States. We found a dataset that will lend itself well to different types of static and interactive visualization.
 
 **Dataset Link** https://data.world/siyeh/state-marriage-rate/workspace/file?filename=state_marriage_rates_90_95_99-16.xlsx
 
