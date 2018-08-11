@@ -1,14 +1,14 @@
-Welcome to the Projet2 wiki!
+# Welcome to the Projet2 wiki!
 
-Project 2 Proposal
+## Project 2 Proposal
 
-Group Members - Sofia Muller, Allison van Gemert, Aaron Liu
+**Group Members** - Sofia Muller, Allison van Gemert, Aaron Liu
 
 Our chose topic is marriage rates in the United States. We found a dataset that will lend itself well to different types of static and interactive visualization.
 
-Dataset Link https://data.world/siyeh/state-marriage-rate/workspace/file?filename=state_marriage_rates_90_95_99-16.xlsx
+**Dataset Link** https://data.world/siyeh/state-marriage-rate/workspace/file?filename=state_marriage_rates_90_95_99-16.xlsx
 
-GitHub link: https://github.com/krashilili/Projet2
+**GitHub link**: https://github.com/krashilili/Projet2
 
 Screenshots for Visualization Inspiration
 ![](https://user-images.githubusercontent.com/6620140/43995107-ae119a42-9d6d-11e8-821e-a70d080496d8.png)
